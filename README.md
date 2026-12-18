@@ -195,6 +195,10 @@ verifiers here take either form.
 - **Strict and typed.** `declare(strict_types=1)` throughout, analysed at PHPStan
   level 9; every exception implements `DsseException`.
 
+## Further reading
+
+- [Verifying envelopes from an external source](docs/verifying-envelopes.md)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
