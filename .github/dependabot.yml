@@ -23,3 +23,21 @@ updates:
         update-types:
           - minor
           - patch
+
+  - package-ecosystem: gomod
+    directory: /tests/interop/go
+    schedule:
+      interval: weekly
+    groups:
+      go-interop:
+        patterns: ['*']
+        update-types: [patch]
+
+  - package-ecosystem: pip
+    directory: /tests/interop/python
+    schedule:
+      interval: weekly
+    groups:
+      python-interop:
+        patterns: ['*']
+        update-types: [minor, patch]
