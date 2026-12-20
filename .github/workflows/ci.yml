@@ -66,6 +66,7 @@ jobs:
 
   interop:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     name: Interop (Go + Python)
 
     steps:
@@ -96,7 +97,7 @@ jobs:
       - name: Install dependencies
         run: |
           composer install --no-progress --prefer-dist --optimize-autoloader
-          pip install -r tests/interop/python/requirements.txt
+          pip install --require-hashes -r tests/interop/python/requirements.txt
 
       - name: Envelopes from the Go and Python reference implementations
         run: |
